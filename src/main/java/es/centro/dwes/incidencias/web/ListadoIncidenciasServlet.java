@@ -47,7 +47,7 @@ public class ListadoIncidenciasServlet extends ServletBase {
 
         out.println("<h1>Incidencias registradas</h1>");
 
-        // Ampliación B: los contadores se calculan en Java sobre todas
+        // Los contadores se calculan en Java sobre todas
         // las incidencias del repositorio, sin tener en cuenta los filtros.
         List<Incidencia> todas = repositorio().listar(null, null);
         int abiertas = 0;
